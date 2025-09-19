@@ -1,0 +1,10 @@
+producer
+consumer
+bidirectional
+producer_sig
+consumer_sig
+producerTimed*
+consumerTimed*
+*.o
+*.out
+*.exe
